@@ -38,7 +38,7 @@ I build end-to-end **real-time control and machine-learning systems** across cus
 
 ### Mantis &nbsp; <sub>2026 to present · solo project · sponsored by PCBWay</sub>
 
-**Stack:** ESP32, Raspberry Pi 5, OpenCV, Flutter, Unity, Fusion 360
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 5" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" /> <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
 
 A stereo-vision quadcopter that estimates its 3D position and motion **without GPS or a barometer**, using two onboard cameras and an IMU.
 
@@ -65,7 +65,7 @@ A stereo-vision quadcopter that estimates its 3D position and motion **without G
 
 ### PidraQRL &nbsp; <sub>2025 to 2026 · team project · YSEA award</sub>
 
-**Stack:** ESP32, PyTorch, Unity HDRP, Flutter, BLE, LoRa
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Unity_HDRP-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity HDRP" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="BLE" /> <img src="https://img.shields.io/badge/LoRa-1C75BC?style=flat-square" alt="LoRa" />
 
 A quadrotor built from scratch with a **live SAC reinforcement learning agent** tuning its roll-controller gains in real time, and a Unity HDRP digital twin mirroring live telemetry.
 
