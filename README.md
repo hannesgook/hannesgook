@@ -30,11 +30,11 @@
 
 I build end-to-end **real-time control and machine-learning systems** across custom hardware and software: embedded firmware, wireless communication, computer vision, and reinforcement learning. I've been programming for 7+ years, and professionally since 2021, when I started my first internship at 15.
 
-**Right now:** Studying at Chalmers, building in Unreal Engine and tuning altitude and position hold on [**KattVis**](https://github.com/hannesgook/kattvis), a GPS-free stereo-vision quadcopter.
+**Right now:** Studying at Chalmers, building in Unreal Engine and tuning altitude and position hold on [**Mantis**](https://github.com/hannesgook/mantis), a GPS-free stereo-vision quadcopter.
 
 ## Featured projects
 
-### KattVis &nbsp; <sub>2026 to present · solo project · sponsored by PCBWay</sub>
+### Mantis &nbsp; <sub>2026 to present · solo project · sponsored by PCBWay</sub>
 
 **Stack:** ESP32, Raspberry Pi 5, OpenCV, Flutter, Unity, Fusion 360
 
@@ -44,8 +44,8 @@ A stereo-vision quadcopter that estimates its 3D position and motion **without G
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/hannesgook/kattvis/main/docs/drone_hero.jpg" alt="KattVis drone"/></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/hannesgook/kattvis/main/docs/left_camera_selected.jpg" alt="Flutter ground station"/></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/hannesgook/mantis/main/docs/drone_hero.jpg" alt="Mantis drone"/></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/hannesgook/mantis/main/docs/left_camera_selected.jpg" alt="Flutter ground station"/></td>
   </tr>
 </table>
 
@@ -57,7 +57,7 @@ A stereo-vision quadcopter that estimates its 3D position and motion **without G
 
 **Status:** Manual test flights completed. Currently tuning altitude and position hold.
 
-[**KattVis on GitHub →**](https://github.com/hannesgook/kattvis)
+[**Mantis on GitHub →**](https://github.com/hannesgook/mantis)
 
 ---
 
