@@ -893,7 +893,7 @@ def render_hero(S, palette=None, motion=None, total=None):
         f'<rect width="{WIDTH}" height="{H}" rx="10" fill="{HERO_BG}"/>', *parts, "</svg>"])
 
 
-AWARD_TEXT = "YSEA MOST OUTSTANDING STEM EXHIBIT  ·  UNGA FORSKARE 2026"
+AWARD_TEXT = "YSEA AWARD FOR MOST OUTSTANDING EXHIBIT  ·  UNGA FORSKARE 2026"
 
 
 def render_award(palette=None, theme="dark"):

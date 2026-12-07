@@ -10,11 +10,13 @@
 
 **Computer Science & Engineering (MSc) student at Chalmers University of Technology**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="out/award-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="out/award-light.svg">
-  <img alt="YSEA Most Outstanding STEM Exhibit, Unga Forskare 2026" src="out/award-dark.svg">
-</picture>
+<a href="https://github.com/hannesgook/PidraQRL/blob/main/docs/ysea_certificate.jpg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="out/award-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="out/award-light.svg">
+    <img alt="YSEA Award for Most Outstanding Exhibit, Unga Forskare 2026" src="out/award-dark.svg">
+  </picture>
+</a>
 
 <a href="https://www.linkedin.com/in/hannesgook/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
